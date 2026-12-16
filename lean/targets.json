@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224715-EAE5-EveryCompactKakeyaSetHasFullHausdorffDimension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "64e56a9e5f3525414b4b718348ac7a86be730a5d84db35e9f816d417a7b9bfd8",
+      "source": {
+        "revision": "f411a8ccdac657cf556807e1f7cbd4fcf1eda14d",
+        "path": "README.md",
+        "sha256": "88a72ac58c6ed497daa3b904f15cc54bda43e33b6b72410fa5c217fc795e3922",
+        "authors": [
+          "Hong Wang",
+          "Joshua Zahl"
+        ],
+        "locator": "arXiv:2502.17655v1, Section 1 (Introduction), p. 3, opening paragraph, first two sentences. The target is the Hausdorff-dimension assertion.",
+        "prior_credit": "Wang and Zahl restate the classical conjecture in the cited opening paragraph. The one-dimensional case follows directly from the unit segment condition. R. O. Davies proved the planar case in 1971. Wang and Zahl prove the three-dimensional case in Theorem 1.1 of the cited version. Tamás Keleti and András Máthé established the equivalence with the Hausdorff-dimension formulation for arbitrary subsets."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, does every compact set $K\\subseteq\\mathbb{R}^n$ that contains a Euclidean unit line segment in every direction have Hausdorff dimension $\\dim_{\\mathrm H}K=n$?",
+          "title": "Kakeya Set Conjecture for Hausdorff Dimension",
+          "value": "The conjecture asks how small the Hausdorff dimension of a set can be if it contains a unit segment in every direction. The formal statement fixes the Euclidean metric and makes the dimension quantifier explicit, so a result in a fixed dimension has a precise specialization."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，若紧集 $K\\subseteq\\mathbb{R}^n$ 在每个方向上都包含一条欧氏单位线段，是否必有 Hausdorff 维数 $\\dim_{\\mathrm H}K=n$？",
+          "title": "挂谷集合猜想的 Hausdorff 维数表述",
+          "value": "猜想考察每个方向都含有单位线段的集合能有多小的 Hausdorff 维数。形式化固定欧氏度量并明确量化空间维数，便于准确表述各个已知维数的特例。"
+        }
+      }
+    }
+  }
 }
